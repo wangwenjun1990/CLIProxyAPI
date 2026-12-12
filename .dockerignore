@@ -39,3 +39,17 @@ bin
 .bmad
 _bmad
 _bmad-output
+
+# Environment and secrets
+.env
+.env.*
+
+# Runtime plugins
+plugins
+
+# Local deployment overrides
+docker-compose.override.yml
+
+# Local backups
+backups
+*.bak
